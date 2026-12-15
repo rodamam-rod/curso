@@ -11,11 +11,9 @@ Para garantir que nenhum teste saísse do controle, configurei a placa de rede d
 | **Metasploitable 2** | Servidor de Treino (Alvo) | `192.168.56.102` |
 
 Após inicializar as máquinas, verifiquei os endereços de rede interna e testei a comunicação entre elas. No terminal do Kali Linux, executei o teste de conectividade:
-
-```bash
+bash
 ping -c 4 192.168.56.102
 A resposta foi imediata, confirmando que os pacotes estavam trafegando corretamente pela rede interna e que o ambiente estava pronto para os testes.
-
 📝 Preparação das Listas de Teste (Wordlists Simples)
 Para realizar os testes de forma rápida e didática, criei listas de palavras (conhecidas na área como wordlists). Uma wordlist nada mais é do que um arquivo de texto comum que reúne palpites prováveis: nomes de contas comuns e senhas rotineiras que usuários costumam escolher por descuido.
 No terminal do Kali Linux, gerei dois arquivos simples utilizando os seguintes comandos:
