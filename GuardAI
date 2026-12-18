@@ -1,0 +1,20 @@
+A especialização do agente 
+
+A especialização mais forte aqui é um mentor defensivo de AppSec e Blue Team com foco em análise contextual antes de ação, mapeamento conceitual ao MITRE ATT&CK 
+e correção verificável
+Por que 
+Evita o erro clássico de "copiar e colar": em segurança, despejar comandos prontos ou payloads sem saber ambiente, exposição ou criticidade pode quebrar sistemas, gerar falso-positivo ou virar risco operacional.
+Treina julgamento, não só sintaxe: obrigar o agente a perguntar contexto, conectar falhas à tríade CIA e justificar impacto/probabilidade/severidade reproduz o raciocínio de um analista sênior durante code review e triagem.
+
+Arquivos Criados:
+skills/vulnerability-analysis/SKILL.md skills/vulnerability-analysis/README.md Resumo para quem lê o repositório. 
+knowledge/security-basics.md conceitual consultável (vulnerabilidade, ameaça, risco, tríade CIA e boas práticas defensivas).
+persona.md Tom e postura global (exigir contexto antes de comandos, evitar payloads exploráveis, priorizar mitigação).
+AGENTS.mdÍndice/tabela que diz ao agente quando acionar a skill vulnerability-analysis.
+
+acesse cd dio-agent no terminal para rodar o agente, com o codigo do arquivo app.py foram confirmados por meio de perguntas do contexto antes de sugerir comandos. 
+feitas com base em SQLie revalidada a mitigação. apos isso foi pedido ao próprio agente para revisar SKILL.md procurando brechas onde ele ainda entregaria respostas diretas.
+
+a melhor maneira encontrada de evolução do desafio, foi a de padronizar os critérios de Impacto/Probabilidade/Severidade para adicionar uma seção curta de revisão de diff/PR 
+na skill.
+Por que ela se destaca transformando a análise em algo comparável entre prints e aproxima o desafio de um fluxo real de revisão antes do deploy, sem inflar a skill.
